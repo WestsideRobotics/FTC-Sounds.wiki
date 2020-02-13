@@ -59,7 +59,7 @@ A timed pause is essential if a sound plays in a tight loop.  The audio file can
 
 Even if a gamepad button triggers playback in a repeat loop, a pause is still needed.  The loop cycles faster than a human can release the button, so there can that staccato of repeated starts.  A "backlog" of waiting playbacks can build up; the sounds may continue to play out even after the button has been released.  Eventually the backlogged files will all play, and the sounds will stop.
 
-The timed pause can be done with **sleep()** or a **custom timer**.  A tutorial on Blocks timers is [here](https://github.com/WestsideRobotics/FTC-Timers/wiki).
+The timed pause can be done with **sleep()** as shown below, or with a **custom timer**.  A tutorial on Blocks timers is [here](https://github.com/WestsideRobotics/FTC-Timers/wiki).
 
 
 <p align="center">[[/Images/0180-gamepad-loop.png|]]<p>
