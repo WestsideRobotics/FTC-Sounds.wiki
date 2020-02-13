@@ -57,7 +57,7 @@ Now add the play Block where desired. This **begins** playback only; the Op Mode
 
 A timed pause is essential if a sound plays in a tight loop.  The audio file can start repeatedly, so fast that it sounds like static noise or an irritating staccato of continuous starts.  
 
-Even if a gamepad button triggers playback in a repeat loop, a pause is still needed.  The loop cycles faster than a human can release the button, so there can that staccato of repeated starts.  A "backlog" of waiting playbacks can build up; the sounds may continue to play out even after the button has been released.  Eventually the backlogged files will all play, and the sounds will stop.
+Even if a gamepad button triggers playback in a repeat loop, a pause is still needed.  The loop cycles faster than a human can release the button, allowing that staccato of repeated starts.  A "backlog" of waiting playbacks can build up; the sounds may continue to play out even after the button has been released.  Eventually the queued files will all play, and the sounds will stop.
 
 The timed pause can be done with **sleep()** as shown below, or with a **custom timer**.  A tutorial on Blocks timers is [here](https://github.com/WestsideRobotics/FTC-Timers/wiki).
 
@@ -76,11 +76,14 @@ Review the **optional** green Blocks to adjust volume, rate and looping. Hover t
 
 <p align="center">[[/Images/0190-options.png|]]<p>
 
+Make these settings **before** playing the audio file.
+
+
 ### Other Notes
 
 The sound plays back on **both** RC and DS phones.  Make sure the phone **audio** volume is set high, not just the ringtone volume.  Note that the REV Control Hub has no speakers.
 
-The **.stop** command simply stops a currently playing sound file.  It does not disable SoundPool.
+The **.stop** command simply stops a currently playing sound file.  It does not permanently disable SoundPool.
 
 <p align="center">[[/Images/0190-stop.png|]]<p>
 
@@ -94,13 +97,13 @@ FTC Blocks uses Android's SoundPool, which is intended for short audio clips, ba
 
 Two tips are posted [here](https://stackoverflow.com/questions/43060791/android-soundpool-can-only-play-6-seconds-mp3/43806349#43806349) for extending the playing time, possibly up to 30 seconds:
 
-Record the audio in mono rather than stereo
+1. Record the audio in mono rather than stereo
 
-Convert the file to OGG format, which works in native Android SoundPool but might not be supported in FTC Blocks; worth a try.
+2. Convert the file to OGG format, which works in native Android SoundPool but might not be supported in FTC Blocks; worth a try.
 
 There is mention made of keeping your file size under 1 Mb, but apparently the actual limit is 1 Mb of buffer size (memory) which is not the same as file size. In any case SoundPool does **not** have any inherent time limit such as 6 seconds.
 
-If you can't stretch your recording to 30 seconds, a last resort might be to break it up into several sections and play them in order. With great care you could overlay this onto a completed/fine-tuned Linear Op Mode autonomous. Or you could re-write your autonomous as a state machine in an Iterative Op Mode, and play the audio clips in a timed sequence. Not so easy but maybe a good programming project. Learn about Blocks timers [here](https://github.com/WestsideRobotics/FTC-Timers/wiki).
+If you can't stretch the play time enough, a last resort might be to break up your recording into several sections and play them in order. With great care you could overlay this onto a completed/fine-tuned Linear Op Mode autonomous. Or you could re-write your autonomous as a state machine in an Iterative Op Mode, and play the audio clips in a timed sequence. Not so easy but maybe a good programming project! Learn about Blocks timers [here](https://github.com/WestsideRobotics/FTC-Timers/wiki).
 
 .
 
