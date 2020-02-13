@@ -78,7 +78,7 @@ Review the **optional** green Blocks to adjust volume, rate and looping. Hover t
 
 ### Other Notes
 
-The sound plays back on **both** RC and DS phones.  Make sure the phone **audio** volume is set high, not just the ringtone volume.
+The sound plays back on **both** RC and DS phones.  Make sure the phone **audio** volume is set high, not just the ringtone volume.  Note that the REV Control Hub has no speakers.
 
 The **.stop** command simply stops a currently playing sound file.  It does not disable SoundPool.
 
@@ -86,7 +86,7 @@ The **.stop** command simply stops a currently playing sound file.  It does not 
 
 Sound files are stored on the RC phone, in a folder named FIRST/blocks/sounds.
 
-Special note... you may find that Android does not load or play the audio files instantly, especially not the first time. It takes some practice to determine a file's response characteristics; still there can be unpredictable system-related variation. Also, there are practical limits on **file size** or **playback length**.
+Special note... you may find that Android does not load or play the audio files instantly, especially not the first time. It takes some practice to determine a file's response characteristics; still there can be unpredictable system-related variation.
 
 ### Playback Limitations
 
