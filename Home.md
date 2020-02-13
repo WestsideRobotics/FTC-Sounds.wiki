@@ -1,7 +1,7 @@
 
 FTC Blocks allows playing sounds on the RC phone.  Here's a general guide to this fun and useful feature.
 
-Step 1. Find or record your sound files. Blocks can play audio files in the **.wav** and **.mp3** formats. Many free websites can convert your existing audio file into those formats. I've posted some short samples [here](https://drive.google.com/drive/u/2/folders/1wSuYg5JiL2xmUVx7tfV0vUvIK-ERtv7J).
+Step 1. Find or record your sound files. Blocks can play audio files in the **.wav** and **.mp3** formats. Many free websites can convert your existing audio file into those formats. Some short samples are posted [here](https://drive.google.com/drive/u/2/folders/1wSuYg5JiL2xmUVx7tfV0vUvIK-ERtv7J).
 
 Step 2. In the top-level Blocks interface (list of Op Modes), click on "**Sounds**" at the right side of the screen. This open a new Chrome tab called My Sounds, where you can upload and manage sound files. Upload your .wav and/or .mp3 files from the computer. Use unique filenames; don't upload hello.wav and hello.mp3.
 
@@ -9,7 +9,7 @@ Step 3. Leave that tab open, return to the first Chrome tab. Open a Blocks Op Mo
 
 Step 4. **Initialize** SoundPool. Suggest doing this before waitForStart, to allow time to complete.
 
-Step 5. **Optional** to preload the sound file, which theoretically improves response for larger files. This is done with a **Repeat** Loop. Change the '**while**' to '**until**', and attach one of the **preloadSound** Blocks. There's one for the SoundResource class which contains this year's memorable (!) Skystone sounds, and the other is for your own previously uploaded sound files.
+Step 5. **Optional** to preload the sound file, which theoretically improves response for larger files. This is done with a **Repeat** Loop. Change the '**while**' to '**until**', and attach one of the **preloadSound** Blocks. There's one for the SoundResource class which (in 2019-2020) contain the memorable (!) Skystone sounds, and the other is for your own previously uploaded sound files.
 
 This block returns 'TRUE' when the preloading task is complete. The loop can remain empty, unless you want to include telemetry re. the preloading status. In any case you might want **telemetry** afterwards to indicate completion.
 
