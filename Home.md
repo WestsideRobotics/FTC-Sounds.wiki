@@ -61,7 +61,6 @@ Even if a gamepad button triggers playback in a repeat loop, a pause is still ne
 
 The timed pause can be done with **sleep()** as shown below, or with a **custom timer**.  A tutorial on Blocks timers is [here](https://github.com/WestsideRobotics/FTC-Timers/wiki).
 
-
 <p align="center">[[/Images/0180-gamepad-loop.png|]]<p>
 
 Windows Explorer gives an estimate of playback duration, rounded to the nearest second.
@@ -69,6 +68,10 @@ Windows Explorer gives an estimate of playback duration, rounded to the nearest 
 <p align="center">[[/Images/0200-audio-length.png|]]<p>
 
 Right-click on any column heading, and choose "Length" (not "Duration").  This gives a starting point for determining the exact amount of timed pause needed by a sound clip.
+
+### Use in Development
+
+Sounds can be a very useful tool for programming and debugging.
 
 ### SoundPool Options
 
