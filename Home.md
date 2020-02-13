@@ -44,5 +44,5 @@ If you can't stretch your recording to 30 seconds, a last resort might be to bre
 
 Sound files are stored on the RC phone, in a folder named FIRST/blocks/sounds.
 
-The .stop command disables SoundPool.  It's not intended to simply 'stop' the currently playing sound file, although that is what happens when SoundPool overall is disabled.
+The **.stop** command disables SoundPool.  It's not intended to simply 'stop' the currently playing sound file, although that is what happens when SoundPool is disabled.
 
