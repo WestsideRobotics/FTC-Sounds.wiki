@@ -119,7 +119,7 @@ Here are two tips to 'stretch' your playing time, possibly up to 30 seconds:
 
 Various websites offer free conversion to .OGG format, including at least [this site](https://audio.online-convert.com/convert-to-ogg) also allowing audio channels to change from stereo to mono.  Sampling rate may help too; try 16,000 Hz.
 
-For example, a 4-second .wav audio file was reduced from 376 KB to 18 KB in .OGG format, and played in FTC Blocks.
+For example, a 4-second .wav audio file was reduced from 376 Kb to 18 Kb in .OGG format, and played in FTC Blocks.
 
 Some [forums](https://stackoverflow.com/questions/43060791/android-soundpool-can-only-play-6-seconds-mp3) mention keeping the file size under 1 Mb, but apparently the actual limit is 1 Mb of **buffer size** (memory) which is not the same as file size. Over-limit cases are flagged in the log file.  In any case SoundPool does **not** have an inherent time limit such as 6 seconds.
 
