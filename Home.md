@@ -9,7 +9,13 @@ A different (upcoming) tutorial will cover Text-to-Speech that plays only on the
 
 ### Step 1 - Audio Files
 
-Find or record your sound files. Blocks can play audio files in the popular **.wav** and **.mp3** formats. Many free websites can convert your existing audio file into those formats. Some short samples are posted [here](https://drive.google.com/drive/u/2/folders/1wSuYg5JiL2xmUVx7tfV0vUvIK-ERtv7J).
+Find or record your sound files. Blocks can play audio files in the popular **.wav** and **.mp3** formats. Some short samples are posted [here](https://drive.google.com/drive/u/2/folders/1wSuYg5JiL2xmUVx7tfV0vUvIK-ERtv7J).
+
+Most laptop computers can easily make voice recordings.
+
+<p align="center">[[/Images/0080-sound-recorder.png|]]<p>
+
+In Windows, the Sound Recorder program creates .wma files.  Many free websites like [this one](https://audio.online-convert.com/convert-to-mp3) can convert your existing audio file into .wav or .mp3 format.
 
 ### Step 2 - My Sounds
 
@@ -29,7 +35,7 @@ Leave the My Sounds tab open, and return to the first Chrome tab. Open a Blocks 
 
 ### Step 4 - Initialize SoundPool
 
-**Initialize** SoundPool.  It's best to do this before waitForStart, to save time later.
+It's best to do this before waitForStart, to save time later.
 
 <p align="center">[[/Images/0140-initialize-SoundPool.png|]]<p>
 
