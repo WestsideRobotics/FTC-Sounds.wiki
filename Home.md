@@ -99,21 +99,25 @@ Sound files are stored on the RC phone, in a folder named FIRST/blocks/sounds.  
 
 Special note... you may find that Android does not load or play the audio files instantly, especially the first time. It takes some practice to determine a file's response characteristics; still there can be unpredictable system-related variation.  Consider pre-playing key sounds, for instant response later.
 
-### Playback Limitations
+### Longer Playbacks
 
-Some users find that sounds won't play longer than about 6 seconds.
+Some users have trouble playing audio files longer than about 6 seconds.
 
 FTC Blocks uses Android's **SoundPool** which is intended for short audio clips, basically just sound effects. A different Android tool is the MediaPlayer class (not available in FTC Blocks) intended for longer audio files.
 
-Two tips are posted [here](https://stackoverflow.com/questions/43060791/android-soundpool-can-only-play-6-seconds-mp3/43806349#43806349) for extending the playing time, possibly up to 30 seconds:
+Here are two tips to 'stretch' your playing time, possibly up to 30 seconds:
 
-1. Record the audio in mono rather than stereo.
+1. Record the audio in **mono** rather than stereo.
 
-2. Convert the file to OGG format, which works in native Android SoundPool but might not be supported in FTC Blocks; worth a try.
+2. Convert the file to **.OGG** format, which **is** supported in FTC Blocks.
 
-There is mention made of keeping your file size under 1 Mb, but apparently the actual limit is 1 Mb of **buffer size** (memory) which is not the same as file size.  In any case SoundPool does **not** have an inherent time limit such as 6 seconds.
+Various websites offer free conversion to .OGG format, including at least [this site](https://audio.online-convert.com/convert-to-ogg) also allowing audio channels to change from stereo to mono.  Sampling rate may help too; try 16,000 Hz.
 
-If you can't stretch the play time enough, a last resort might be to break up your recording into **several sections** and play them in order. With great care you could overlay this onto a completed/fine-tuned Linear Op Mode autonomous. Or you could re-write your autonomous as a state machine in an Iterative Op Mode, and play the audio clips in a **timed sequence**. Not so easy but maybe a good programming project! Learn about Blocks timers [here](https://github.com/WestsideRobotics/FTC-Timers/wiki).
+For example, a 4-second .wav audio file was reduced from 376 KB to 18 KB in .OGG format, and played in FTC Blocks.
+
+Some [forums](https://stackoverflow.com/questions/43060791/android-soundpool-can-only-play-6-seconds-mp3) mention keeping the file size under 1 Mb, but apparently the actual limit is 1 Mb of **buffer size** (memory) which is not the same as file size. Over-limit cases are flagged in the log file.  In any case SoundPool does **not** have an inherent time limit such as 6 seconds.
+
+One FTC team wanted a theme song for autonomous.  If the playing time can't be stretched enough, a last resort might be to break up the recording into **several sections** and play them in order. With great care this could be overlaid onto a completed/fine-tuned Linear Op Mode autonomous. Or the autonomous could be re-written as a **state machine** in an Iterative Op Mode, with the audio clips played in a **timed sequence**. Not so easy but maybe a good programming project! Learn about Blocks timers [here](https://github.com/WestsideRobotics/FTC-Timers/wiki).
 
 .
 
