@@ -117,7 +117,7 @@ Here are two tips to 'stretch' your playing time, possibly up to 30 seconds:
 
 2. Convert the file to **.OGG** format, which **is** supported in FTC Blocks.
 
-Various websites offer free conversion to .OGG format, including at least [this site](https://audio.online-convert.com/convert-to-ogg) also allowing audio channels to change from stereo to mono.  Sampling rate may help too; try 16,000 Hz.
+Various websites offer free conversion to .OGG format, including at least [this site](https://audio.online-convert.com/convert-to-ogg) also allowing audio channel conversion from stereo to mono.  Sampling rate may help too; try 16,000 Hz.
 
 For example, a 4-second .wav audio file was reduced from 376 Kb to 18 Kb in .OGG format, and played in FTC Blocks.
 
