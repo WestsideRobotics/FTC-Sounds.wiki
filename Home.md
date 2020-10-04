@@ -3,7 +3,7 @@
 
 FTC Blocks can play short sounds on the Robot Controller (RC) and Driver Station (DS) phones.  Here's a general guide to this fun and useful feature.
 
-A different (upcoming) tutorial will cover Text-to-Speech that plays only on the DS phone -- also a fun and useful feature.
+A [different tutorial](https://github.com/WestsideRobotics/FTC-DS-Speech/wiki) covers Text-to-Speech Telemetry that plays only on the DS phone or Driver Station -- also a fun and useful feature.
 
 ***
 
@@ -103,6 +103,8 @@ The **.stop** command simply stops a currently playing sound file.  It does not 
 
 Sound files are stored on the RC phone, in a folder named FIRST/blocks/sounds.  Here you will see all the files from the My Sounds listing.
 
+For spoken audio that plays only on the Driver Station or DS phone, see this tutorial on [speech Telemetry](https://github.com/WestsideRobotics/FTC-DS-Speech/wiki).
+
 Special note... you may find that Android does not load or play the audio files instantly, especially the first time. It takes some practice to determine a file's response characteristics; still there can be unpredictable system-related variation.  Consider pre-playing key sounds, for instant response later.
 
 ### Longer Playbacks
@@ -125,6 +127,9 @@ Some [forums](https://stackoverflow.com/questions/43060791/android-soundpool-can
 
 One FTC team wanted a theme song for autonomous.  If the playing time can't be stretched enough, a last resort might be to break up the recording into **several sections** and play them in order. With great care this could be overlaid onto a completed/fine-tuned Linear Op Mode autonomous. Or the autonomous could be re-written as a **state machine** in an Iterative Op Mode, with the audio clips played in a **timed sequence**. Not so easy but maybe a good programming project! Learn about Blocks timers [here](https://github.com/WestsideRobotics/FTC-Timers/wiki).
 
-.
+***
 
-<i>Questions, comments and corrections to: westsiderobotics@verizon.net</i>
+<br><i>Questions, comments and corrections to: westsiderobotics@verizon.net</i>
+<br>
+<br>
+
